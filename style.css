@@ -1,0 +1,211 @@
+:root {
+            --primary-teal: #1abc9c; /* The primary teal color from the image */
+            --light-grey: #f8f9fa; /* For grey backgrounds and sections */
+        }
+
+
+        body {
+            font-family: Arial, sans-serif; /* Placeholder font */
+            background-color: #fff;
+        }
+
+
+
+        /* Top Header Bar */
+        .top-header {
+            background-color: var(--light-grey);
+            padding: 5px 0;
+            font-size: 0.8rem;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .top-header-links a {
+            color: #555;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        .top-header-info {
+            text-align: right;
+            color: #555;
+        }
+
+        /* Main Header with Logo */
+        .main-header {
+            padding: 20px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .logo-placeholder {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+            text-transform: uppercase;
+        }
+
+        .nav-icons a {
+            color: #555;
+            font-size: 1.2rem;
+            margin-left: 15px;
+            text-decoration: none;
+        }
+
+        .search-input {
+            border-radius: 20px;
+        }
+
+        /* Main Teal Navigation Menu */
+        .main-nav {
+            background-color: var(--primary-teal);
+            padding: 0;
+        }
+
+        .navbar-nav .nav-link {
+            color: #fff !important;
+            padding: 10px 15px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .navbar-nav .nav-link:hover {
+            background-color: #148f77; /* Darker teal on hover */
+        }
+
+        /* Hero / Large Banner Section */
+        .hero-section {
+            background-color: #e6f7f4; /* Very light teal background */
+            padding: 80px 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            padding-left: 50px;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .hero-text {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 30px;
+            max-width: 400px; /* To wrap text like the image */
+        }
+
+        .hero-button {
+            background-color: var(--primary-teal);
+            border: none;
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .hero-image-side img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Generic Section Title Styles */
+        .section-title {
+            color: var(--primary-teal);
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        /* Best Sellers Carousel Section */
+        .best-sellers-section {
+            background-color: var(--light-grey);
+            padding: 60px 0;
+        }
+
+        .category-filter {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 30px;
+            text-align: right; /* Aligned to right as per image */
+        }
+
+        .category-filter li {
+            display: inline-block;
+            margin-left: 15px;
+        }
+
+        .category-filter a {
+            color: #555;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .product-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            padding: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .product-card img {
+            max-height: 50px;
+            width: auto;
+            margin-bottom: 15px;
+        }
+
+        .product-name {
+            font-size: 0.9rem;
+            color: #333;
+            height: 40px; /* Minimum height for text alignment */
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            font-weight: bold;
+            color: var(--primary-teal);
+        }
+
+        /* Carousel Navigation Buttons */
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: 5%; /* Make buttons narrower */
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            filter: invert(1); /* Invert color to make them visible on light background */
+        }
+
+        /* Popular Categories Grid Section */
+        .popular-categories-section {
+            padding: 60px 0;
+        }
+
+        .discover-link {
+            float: right;
+            color: var(--primary-teal);
+            text-decoration: none;
+        }
+
+        .category-card {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .category-card img {
+            max-width: 100%;
+            border: 1px solid #e0e0e0;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--light-grey);
+            padding: 40px 0;
+            margin-top: 40px;
+            border-top: 1px solid #e0e0e0;
+        }
